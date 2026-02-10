@@ -6,7 +6,7 @@
 const nome = "Sibele"; //string
 const idade = 27; //number (inteiro)
 const altura = 1.65; //number (float)
-const graduada = true; //boolean
+const temHabilitacao = true; //boolean
 
 // 2. Valores especiais
 
